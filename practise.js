@@ -6,6 +6,7 @@ const person = {
     state: "Uttar Pradesh",
     pin: "261201"
     school: "EGS"
+    Fathers :"Arun"
   }
 };
 
