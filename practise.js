@@ -5,7 +5,7 @@ const person = {
     line2: "Biswan, Sitapur",
     state: "Uttar Pradesh",
     pin: "261201"
-    
+    school: "EGS"
   }
 };
 
